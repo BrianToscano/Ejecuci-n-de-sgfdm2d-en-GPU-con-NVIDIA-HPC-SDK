@@ -1,0 +1,27 @@
+
+	Staggered-Grid Finite-Diference 2D Elastic Wave Propagation
+Finite Difference Mesh = 401 x 401
+Increments: hx = 2.5, hz = 2.5
+Time increment = 0.000875, NT = 1715
+Beginning time-stepping loop...
+t =    0.175, BIN file: ./OUTPUT/ux00000200.bin
+t =    0.175, BIN file: ./OUTPUT/uz00000200.bin
+t =     0.35, BIN file: ./OUTPUT/ux00000400.bin
+t =     0.35, BIN file: ./OUTPUT/uz00000400.bin
+t =    0.525, BIN file: ./OUTPUT/ux00000600.bin
+t =    0.525, BIN file: ./OUTPUT/uz00000600.bin
+t =      0.7, BIN file: ./OUTPUT/ux00000800.bin
+t =      0.7, BIN file: ./OUTPUT/uz00000800.bin
+t =    0.875, BIN file: ./OUTPUT/ux00001000.bin
+t =    0.875, BIN file: ./OUTPUT/uz00001000.bin
+t =     1.05, BIN file: ./OUTPUT/ux00001200.bin
+t =     1.05, BIN file: ./OUTPUT/uz00001200.bin
+t =    1.225, BIN file: ./OUTPUT/ux00001400.bin
+t =    1.225, BIN file: ./OUTPUT/uz00001400.bin
+t =      1.4, BIN file: ./OUTPUT/ux00001600.bin
+t =      1.4, BIN file: ./OUTPUT/uz00001600.bin
+t =    1.501, BIN file: ./OUTPUT/ux00001715.bin
+t =    1.501, BIN file: ./OUTPUT/uz00001715.bin
+End of time-stepping loop.
+
+Ellapsed time = 16.2504

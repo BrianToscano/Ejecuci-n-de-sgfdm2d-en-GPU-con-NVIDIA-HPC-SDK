@@ -1,0 +1,61 @@
+
+	Staggered-Grid Finite-Diference 2D Elastic Wave Propagation
+Finite Difference Mesh = 1201 x 1201
+Increments: hx = 0.833333, hz = 0.833333
+Time increment = 0.000291667, NT = 5143
+Beginning time-stepping loop...
+t =  0.05833, BIN file: ./OUTPUT/ux00000200.bin
+t =  0.05833, BIN file: ./OUTPUT/uz00000200.bin
+t =   0.1167, BIN file: ./OUTPUT/ux00000400.bin
+t =   0.1167, BIN file: ./OUTPUT/uz00000400.bin
+t =    0.175, BIN file: ./OUTPUT/ux00000600.bin
+t =    0.175, BIN file: ./OUTPUT/uz00000600.bin
+t =   0.2333, BIN file: ./OUTPUT/ux00000800.bin
+t =   0.2333, BIN file: ./OUTPUT/uz00000800.bin
+t =   0.2917, BIN file: ./OUTPUT/ux00001000.bin
+t =   0.2917, BIN file: ./OUTPUT/uz00001000.bin
+t =     0.35, BIN file: ./OUTPUT/ux00001200.bin
+t =     0.35, BIN file: ./OUTPUT/uz00001200.bin
+t =   0.4083, BIN file: ./OUTPUT/ux00001400.bin
+t =   0.4083, BIN file: ./OUTPUT/uz00001400.bin
+t =   0.4667, BIN file: ./OUTPUT/ux00001600.bin
+t =   0.4667, BIN file: ./OUTPUT/uz00001600.bin
+t =    0.525, BIN file: ./OUTPUT/ux00001800.bin
+t =    0.525, BIN file: ./OUTPUT/uz00001800.bin
+t =   0.5833, BIN file: ./OUTPUT/ux00002000.bin
+t =   0.5833, BIN file: ./OUTPUT/uz00002000.bin
+t =   0.6417, BIN file: ./OUTPUT/ux00002200.bin
+t =   0.6417, BIN file: ./OUTPUT/uz00002200.bin
+t =      0.7, BIN file: ./OUTPUT/ux00002400.bin
+t =      0.7, BIN file: ./OUTPUT/uz00002400.bin
+t =   0.7583, BIN file: ./OUTPUT/ux00002600.bin
+t =   0.7583, BIN file: ./OUTPUT/uz00002600.bin
+t =   0.8167, BIN file: ./OUTPUT/ux00002800.bin
+t =   0.8167, BIN file: ./OUTPUT/uz00002800.bin
+t =    0.875, BIN file: ./OUTPUT/ux00003000.bin
+t =    0.875, BIN file: ./OUTPUT/uz00003000.bin
+t =   0.9333, BIN file: ./OUTPUT/ux00003200.bin
+t =   0.9333, BIN file: ./OUTPUT/uz00003200.bin
+t =   0.9917, BIN file: ./OUTPUT/ux00003400.bin
+t =   0.9917, BIN file: ./OUTPUT/uz00003400.bin
+t =     1.05, BIN file: ./OUTPUT/ux00003600.bin
+t =     1.05, BIN file: ./OUTPUT/uz00003600.bin
+t =    1.108, BIN file: ./OUTPUT/ux00003800.bin
+t =    1.108, BIN file: ./OUTPUT/uz00003800.bin
+t =    1.167, BIN file: ./OUTPUT/ux00004000.bin
+t =    1.167, BIN file: ./OUTPUT/uz00004000.bin
+t =    1.225, BIN file: ./OUTPUT/ux00004200.bin
+t =    1.225, BIN file: ./OUTPUT/uz00004200.bin
+t =    1.283, BIN file: ./OUTPUT/ux00004400.bin
+t =    1.283, BIN file: ./OUTPUT/uz00004400.bin
+t =    1.342, BIN file: ./OUTPUT/ux00004600.bin
+t =    1.342, BIN file: ./OUTPUT/uz00004600.bin
+t =      1.4, BIN file: ./OUTPUT/ux00004800.bin
+t =      1.4, BIN file: ./OUTPUT/uz00004800.bin
+t =    1.458, BIN file: ./OUTPUT/ux00005000.bin
+t =    1.458, BIN file: ./OUTPUT/uz00005000.bin
+t =      1.5, BIN file: ./OUTPUT/ux00005143.bin
+t =      1.5, BIN file: ./OUTPUT/uz00005143.bin
+End of time-stepping loop.
+
+Ellapsed time = 106.109
